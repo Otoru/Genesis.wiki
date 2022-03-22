@@ -1,6 +1,6 @@
 # Welcome to the Genesis docs
 
-Genesis is a python library designed for server as a framework for working with ESL using asyncio.
+Genesis is a python library designed to build applications (with asyncio) that work with freeswitch through ESL.
 
 ## What is Freeswitch?
 
