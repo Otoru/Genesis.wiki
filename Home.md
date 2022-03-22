@@ -15,3 +15,6 @@ ESL is the protocol used for your applications to interact with the freeswitch. 
 ## Why asyncio?
 Asynchronous programming is a type of parallel programming in which a unit of work is allowed to run separately from the primary application thread. When the work is complete, it notifies the main thread about completion or failure of the worker thread. There are numerous benefits to using it, such as improved application performance and enhanced responsiveness. We adopted this way of working, as integrating genesis with other applications is simpler, since you only need to deal with python's native asynchronous programming interface.
 
+# How to start?
+
+Start by following the [Installation](https://github.com/Otoru/Genesis/wiki/Installation) process described in the documentation and then take a look at our [quickstart](https://github.com/Otoru/Genesis/wiki/Quickstart) to learn how to work using genesis.
