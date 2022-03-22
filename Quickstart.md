@@ -52,12 +52,6 @@ So what does this code do?
 - We use the `@app.handler` decorator to define a `handler` function and define that it will be used to handle all `HEARTBEAT` events that are received.
 - We start the consumer with the `app.start()` instruction.
 
-## Comments
-- Genesis use the `Event-Name` field to identify a handler of events.
-- If `Event-Name` value is `CUSTOM`, genesis use a `Event-Subclass` in instead.
-- If event has body, we store your content on `event.body` property.
-- For practical reasons, every event handler should be awaitable.
-
 # Outbound Socket Mode
 
 An outbound socket app made with Genesis looks like this:
