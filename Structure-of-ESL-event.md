@@ -1,5 +1,3 @@
-# Structure of ESL event
-
 An event message has two parts:
 
 - A list of headers (`key: value` based structure).
