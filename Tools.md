@@ -10,19 +10,7 @@ When added to a function that will be used as a handler for FreeSwitch events, i
 | value        | str      | False        | N/A         |
 | regex        | bool     | False        | False       |
 
-### Example whit key and value
-
-```python
-@app.handle('sofia::register')
-@filtrate('from-user', '1000')
-def register(event):
-    domain = event['from-host']
-    username = event['from-user']
-    date = event['Event-Date-Local']
-    print(f'[{date}] {username}@{domain} - Registred.')
-```
-
-### Example whit key only
+### Key only
 
 ```python
 @app.handle('sofia::register')
@@ -34,7 +22,19 @@ def register(event):
     print(f'[{date}] {username}@{domain} - Registred.')
 ```
 
-### Example whit key and regex in value
+### With key and value
+
+```python
+@app.handle('sofia::register')
+@filtrate('from-user', '1000')
+def register(event):
+    domain = event['from-host']
+    username = event['from-user']
+    date = event['Event-Date-Local']
+    print(f'[{date}] {username}@{domain} - Registred.')
+```
+
+### With key and regex in value
 
 ```python
 @app.handle('sofia::register')
