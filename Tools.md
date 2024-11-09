@@ -17,13 +17,6 @@ Option | Description
 --version | Show the version and exit.
 
 
-### Subcommands
-
-Subcommand | Description
--- | --
-consumer | Run your ESL events consumer.
-outbound | Run your outbound services.
-
 ### genesis consumer
 
 Run your ESL events consumer.
